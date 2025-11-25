@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Favicon -->
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/image/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/image/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/image/favicon-16x16.png">
+
+
+    <!-- Custom CSS -->
+
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./assets/js/script.js"></script>
+    
+
+    <title>Admin - Bennettii</title>
+</head>
+<body>
+
+    <nav class="navbar">
+    <ul class="sidebar">
+      <li onclick="esconderBarraLateral()"><a><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#D0D558"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+      <li><a href="_relatoriovendas.html">Relatório de Vendas</a></li>
+      <li><a href="_gerenciarsite.html">Gerenciamento do site</a></li>
+      <li><a href="_registrodados.html">Registro de dados</a></li>
+      <li><a href="_gerenciarfuncionarios.html">Gerenciar Funcionários</a></li>
+      <li><a href="_relatoriologs.html">Relatório de Logs</a></li>
+    </ul>
+    <ul>
+      <li><a href="index.html"><img src="./assets/image/bennettii_nobackground_horizontal.png" height="35px"></a></li>
+      <li href="#" class="esconderMobile"><a href="{profile}"><img src="./assets/image/user.png" alt="Usuário"></a></li>
+      <li onclick="mostrarBarraLateral()" class="menu-btn" style="display: block;"><a><svg xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960"fill="#D0D558"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+    </ul>
+</nav>
+
+<main>
+  <h2 class="texto-centro">Tabela de Usuários</h2>
+  <label class="cor-cinza icon-pesquisa"></label><input type="text" class="barraPesquisa">
+  <table class="tabelas">
+    <tr>
+      <th>ID</th>
+      <th>UID</th>
+      <th>Nome</th>
+      <th>E-mail</th>
+      <th>CPF</th>
+      <th>Endereço</th>
+      <th>Telefone</th>
+      <th>Data de cadastro</th>
+      <th>Total Compras</th>
+      <th>Funcionário</th>
+      <th>Status</th>
+    </tr>
+    <!--Repetir a partir daqui-->
+    <tr>
+      <td>{id}</td>
+      <td>{UID}</td>
+      <td>{Nome}</td>
+      <td>{Email}</td>
+      <td>{CPF}</td>
+      <td>Pedro de Alcântara Francisco Antônio João Carlos Xavier de Paula Miguel Rafael Joaquim José Gonzaga Pascoal Cipriano Serafim de Bragança e Bourbon</td>
+      <td>{Telefone}</td>
+      <td>{DataInclusao}</td>
+      <td>{TotalCompras}</td>
+      <td>{Funcionario}</td>
+      <td>{Status}</td>
+    </tr>
+    <!--Parar aqui-->
+    <tr>
+      <td>{id}</td>
+      <td>{UID}</td>
+      <td>{Nome}</td>
+      <td>{Email}</td>
+      <td>{CPF}</td>
+      <td>{Endereco}</td>
+      <td>{Telefone}</td>
+      <td>{DataInclusao}</td>
+      <td>{TotalCompras}</td>
+      <td>{Funcionario}</td>
+      <td>{Status}</td>
+    </tr>
+  </table>
+</main>
+</body>
+</html>

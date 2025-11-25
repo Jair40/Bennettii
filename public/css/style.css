@@ -1,0 +1,308 @@
+/* Importação de fontes */
+
+@import url('https://fonts.googleapis.com/css?family=Inter');
+@import url('https://fonts.googleapis.com/css?family=Belleza');
+
+
+
+/* Geral */
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color:#D9D9D9;
+    font-family: Inter;
+}
+
+main{
+    padding-top: 60px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.texto-centro{
+    text-align: center;
+}
+
+.cor-cinza {
+    filter: brightness(0) saturate(100%) invert(71%) sepia(2%) saturate(0%) hue-rotate(6deg) brightness(88%) contrast(86%);
+}
+
+.icon-pesquisa {
+    position: relative;
+}
+
+.icon-pesquisa:before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 20px;
+    background: url("../assets/SVG/lupa.svg");
+}
+
+/* Avisos ou erros */
+
+.warning {
+    color: red;
+    display: none;
+}
+
+/* Estilização da Barra de Navegação */
+
+
+nav {
+    background-color: #53613F;
+    border: 2px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.233);
+    font-family: Inter;
+    position: fixed;
+    width: 100%;
+
+}
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav li{
+    height: 50px;
+}
+
+nav a{
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color:#D0D558;
+}
+
+nav a:hover{
+    background-color: #343d28;
+    cursor: pointer;
+    
+}
+
+nav li:first-child{
+    margin-right: auto;
+}
+
+.sidebar{
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 275px;
+    z-index: 0;
+    background-color: #53613F;
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.233);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    animation: appear 0.2s;
+}
+
+
+.menu-btn{
+    display: none;
+}
+
+.sidebar li{
+    width: 100%;
+}
+
+.sidebar a{
+    width: 100%;
+}
+
+
+@media (max-width: 800px){
+    .esconderMobile{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+}
+
+
+
+/* Fim da Barra de Navegação */
+
+
+
+
+
+
+/* Estilização da página de criação de conta */
+
+.login-container{
+    display: flex;
+}
+
+.login-modal h3{
+    text-align: center;
+}
+
+.login-modal {
+    text-align: left;
+    font-family: Inter;
+    /*border: 3px solid #000000;*/
+    background-color: #c9cac6;
+    width: min-content;
+    padding: 5vh;
+    margin: auto;
+    font-weight: 800;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.233);
+}
+
+
+.login-modal input[type=text], input[type=email], input[type=password]{
+    height: 35px;
+    width: 30vh;
+    padding-left: 10px;
+    /* border-radius: 5px; */
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 0px;
+    border-bottom: 2px solid black;
+    background-color: unset;
+}
+
+.login-modal label{
+    border-left: 2px solid black;
+    padding-left: 10px;
+}
+
+.button {
+    margin: auto;
+    text-align: center;
+    width: 32vh;
+    height: 52.12px;
+    border: none;
+    border-radius: 61.5px;
+    background: #4D5C49;
+    color: #FFFFFF;
+    font-family: Inter;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 30px;
+    /* border: 1px solid black; */
+}
+
+.button:hover, .buttonRed:hover {
+    background-color: #D0D558;
+    cursor: pointer;
+    transition: 50ms;
+}
+
+.login-modal a{
+    color:#4D5C49;
+}
+
+.login-modal a:visited {
+    color:#4D5C49;
+}
+
+.login-modal a:hover{
+    cursor: pointer;
+    color: #e8ec77;
+}
+
+/* Termos de Serviço */
+
+.termosServico{
+    font-family: Belleza;
+    margin: 10px 20px 10px 20px;
+    text-align: justify;
+}
+
+.voltar {
+    height: fit-content;
+    font-size: 23px;
+    color: #4D5C49;
+    font-family: Inter;
+    font-weight: 800;
+    margin-left: 20px;
+}
+
+.voltar span{
+    margin-left: 10px;
+}
+
+.voltar:hover{
+    filter: brightness(0) saturate(100%) invert(86%) sepia(96%) saturate(288%) hue-rotate(2deg) brightness(96%) contrast(93%);
+}
+
+
+/* Página do Administrador */
+
+.tabelas table, caption, tr, th, td {
+    font-family: Inter;
+}
+
+.tabelas th {
+    background-color: #53613F;
+    color: white;
+}
+.tabelas tr, th, td {
+    padding: 20px;
+    background-color: #acacac;
+}
+
+.barraPesquisa {
+    height: 20px;
+    width: 5px;
+    padding: 5px 10px 5px 40px;
+    border: none;
+    background-color: #ffffff7c;
+    border-bottom: 2px solid black;
+    margin-bottom: 5px;
+}
+
+.barraPesquisa:focus, .barraPesquisa:hover {
+    background-color: white;
+    width:500px;
+    transition: ease-in;
+}
+
+
+
+/* Animações */
+
+@keyframes appear{
+    from {
+        display: none;
+        opacity: 0;
+    }
+
+    to{
+        display: flex;
+        opacity: 1;
+    }
+}
+
+@keyframes disappear{
+    from {
+        display: flex;
+        opacity: 1;
+    }
+
+    to{
+        display: none;
+        opacity: 0;
+    }
+}

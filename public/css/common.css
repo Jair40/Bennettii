@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css?family=Inter');
+@import url('https://fonts.googleapis.com/css?family=Belleza');
+
+
+a:visited{
+    color: unset;
+}
+
+/* Classes de Fontes de Texto */
+
+
+.fontInter {
+    font-family: Inter;
+}
+
+.fontBelleza {
+    font-family: Belleza;
+}
+
+/* Classe Botões Grandes */
+
+.button {
+    margin: auto;
+    text-align: center;
+    width: 180px;
+    height: 52.12px;
+    border: none;
+    border-radius: 61.5px;
+    background: #4D5C49;
+    color: #FFFFFF;
+    font-family: Inter;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 30px;
+}
+.buttonRed {
+    margin: auto;
+    text-align: center;
+    width: 180px;
+    height: 40px;
+    border: none;
+    border-radius: 61.5px;
+    background: #7F3636;
+    color: #FFFFFF;
+    font-family: Inter;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 30px;
+}
+
+.button:hover, .buttonRed:hover {
+    background-color: #D0D558;
+    cursor: pointer;
+    transition: 150ms;
+}
+
+.smallText {
+    margin-top: 5px;
+    font-size: 17px;
+    font-family: Inter;
+}
+.smallText a{
+    color:#4D5C49;
+}
+.smallText a:hover{
+    color:#D0D558;
+    transition: 150ms;
+}
+
+#hAviso {
+    font-family: Inter;
+}
+
+
+/* Estilo da Barra de Navegação */
+
+
+body {
+    margin: 0px;
+    background-color:#D9D9D9;
+}
+
+a:visited {
+    text-decoration: none;
+    color: unset;
+}
+
+.navbar {
+    background: #4D5C49;
+    width: 100%;
+    height: 3em;
+    margin: auto;
+    overflow: hidden;
+    justify-content: center;
+}
+
+.navbar a{
+    color: #D0D558;
+    font-family: Inter;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-decoration: none;
+}
+
+.navbar a:hover{
+    cursor: pointer;
+    color: #e8ec77;
+}
+
+
+.navbar-links {
+    margin-left: 20px;
+    /*background-color: rgba(34, 189, 194, 0.274);
+    border: 1px solid black;*/
+    float: left;
+    line-height: 100px;
+
+}
+
+.navbar-logo {
+    float: left;
+    position: absolute;
+    margin-left: 46.8%;
+}
+
+.navbar-icons {
+    float: right;
+    margin-right: 20px;
+    line-height: 120px;
+}
+
+/*#navbar-logo {
+    background-color: rgba(194, 34, 34, 0.274);
+    border: 1px solid black;
+}*/
+
+/* Estilização do Footer */
+
+footer {
+    margin-top: 25px;
+}
+
+#footer {
+    margin: 0 auto;
+    bottom: 0;
+    margin-top: 15px;
+    width: 100%;
+    height: 150px;
+    background-color: #4D5C49;
+    position: absolute;
+    color: #D0D558;
+}
+
+#footer #col1 {
+    margin-top: 30px;
+    float: left;
+}
+
+#footer a {
+    color:#D0D558;
+}
+
+#footer a:hover {
+    color:#e8ec77;
+    transition: 150ms;
+}
+
+#col2 .smallText {
+    text-decoration: underline;
+}
+
+#footer #col2 {
+    margin-top: 25px;
+    float: right;
+}
+
+#footer #col2 img {
+    margin-right: 2px;
+}
